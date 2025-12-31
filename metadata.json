@@ -1,0 +1,8 @@
+{
+  "name": "MeDo - AI App Prompter",
+  "description": "A powerful AI interface to prompt and generate your next application ideas using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
